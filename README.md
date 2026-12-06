@@ -11,7 +11,8 @@ incorrect attempts, the puzzle becomes permanently locked for that game
 PREREQUISITES:
 - Have Python 3 on your computer.
 - Download all the files and put them all in a single folder.
-INSTRUCTIONS
+
+INSTRUCTIONS:
 1. Run the terminal
 2. Type the following command into the prompt (Change "PisayMysteryEscapeRoomFolder" to the name of the folder you put the files in, you can also change the path): cd path/to/PisayMysteryEscapeRoomFolder
 3. Type the following command into the prompt to run the game: python main.py
