@@ -19,4 +19,5 @@ INSTRUCTIONS:
 
 ## Major Contributions
 Raillyq Peralta - Coded escape_puzzle.py, cipher_puzzle.py, logic_puzzle.py | Peer-Checked code_vault.py, game_system.py, main.py | Initialized README contents | Documented respective contributions
+
 Rachel Bocalan - Coded code_vault.py, game_system.py, main.py | Peer-Checked escape_puzzle.py, cipher_puzzle.py, logic_puzzle.py | Documented respective contributions
